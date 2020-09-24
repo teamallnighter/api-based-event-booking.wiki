@@ -13,3 +13,5 @@
 [Video 7: Dynamic Relations](https://www.youtube.com/watch?v=bgq7FRSPDpI&list=PL55RiY5tL51rG1x02Yyj93iypUuHYXcB_&index=7&pp=QAFIAQ%3D%3D)
 
 [Video 8: Adding Bookings](https://www.youtube.com/watch?v=WcyYYD5xkuQ&list=PL55RiY5tL51rG1x02Yyj93iypUuHYXcB_&index=8)
+
+[Video 9: Refactoring Our Code](https://www.youtube.com/watch?v=WcyYYD5xkuQ&list=PL55RiY5tL51rG1x02Yyj93iypUuHYXcB_&index=9)
